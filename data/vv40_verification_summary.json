@@ -1,0 +1,1431 @@
+{
+  "morpher_qa": {
+    "nominal_volume_diff_pct": 0.49429868263723015,
+    "configs": [
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 21.839695930480957,
+        "open_edges": 0,
+        "volume_ml": 185.72240151012494,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 0.0,
+        "config": "nominal"
+      },
+      {
+        "params": {
+          "delta_en_mm": -2.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 19.05237650871277,
+        "open_edges": 0,
+        "volume_ml": 185.43593787158233,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 141.28000000000003,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 0.0,
+        "config": "en_-2.0"
+      },
+      {
+        "params": {
+          "delta_en_mm": 2.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 26.497113466262817,
+        "open_edges": 0,
+        "volume_ml": 185.9144826486675,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 275.20000000000005,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 0.0,
+        "config": "en_+2.0"
+      },
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": -2.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 31.603994607925415,
+        "open_edges": 0,
+        "volume_ml": 185.4771840596689,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 212.24000000000004,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 0.0,
+        "config": "ex_-2.0"
+      },
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": 2.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 68.95583534240723,
+        "open_edges": 0,
+        "volume_ml": 185.90148299538902,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 318.32000000000005,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 0.0,
+        "config": "ex_+2.0"
+      },
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": -0.8,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 31.4750497341156,
+        "open_edges": 0,
+        "volume_ml": 185.9575845884927,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 1.3685403131096903,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 55.45790544495685,
+        "A_FL3_mm2": 536.4657266151626,
+        "A_fen_mm2": 0.0,
+        "config": "flap_-0.8"
+      },
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": 0.8,
+          "d_fen_mm": 0.0
+        },
+        "elapsed_s": 121.48081254959106,
+        "open_edges": 0,
+        "volume_ml": 184.96694767138982,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.45271085460852,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 82.03626222765888,
+        "A_FL3_mm2": 501.5690976291662,
+        "A_fen_mm2": 0.0,
+        "config": "flap_+0.8"
+      },
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 2.0
+        },
+        "elapsed_s": 53.52848291397095,
+        "open_edges": 0,
+        "volume_ml": 185.72883653698653,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 3.141592653589793,
+        "config": "fen_2.0"
+      },
+      {
+        "params": {
+          "delta_en_mm": 0.0,
+          "delta_ex_mm": 0.0,
+          "delta_flap_mm": 0.0,
+          "d_fen_mm": 4.0
+        },
+        "elapsed_s": 91.2031638622284,
+        "open_edges": 0,
+        "volume_ml": 185.7481027652422,
+        "all_probes_inside": true,
+        "min_probe_clearance_mm": 2.1502959916097044,
+        "port_area_errors_pct": {
+          "inlet": 1.202126340303155,
+          "BCT": -0.4278620236628481,
+          "LCA": -0.22378309389351694,
+          "LSA": 0.7737059533447803,
+          "outlet": 0.6396504970988217
+        },
+        "A_en_mm2": 256.32000000000005,
+        "A_ex_mm2": 312.64000000000004,
+        "A_TL3_mm2": 69.2352161272429,
+        "A_FL3_mm2": 520.6268237319309,
+        "A_fen_mm2": 12.566370614359172,
+        "config": "fen_4.0"
+      }
+    ]
+  },
+  "rcr_0d_benchmark": {
+    "n_cells": 25920,
+    "mesh_ok": true,
+    "poiseuille_fully_developed_pa": 3.8953708202800965,
+    "steady_pipe_dp_mmHg": 0.09440352619599436,
+    "cycle3_exact_Psys_Pdias_PMAP_mmHg": [
+      127.06108035418586,
+      53.3874312340833,
+      83.87620556609639
+    ],
+    "cycle3_parallel_Psys_Pdias_PMAP_mmHg": [
+      127.14947014742489,
+      53.377728649404126,
+      83.87765529897617
+    ],
+    "cycle3_l2_error_serial_pct": 0.05964702823614303,
+    "cycle3_l2_error_parallel_pct": 0.05964599738643565,
+    "serial_vs_parallel_max_rel_diff": 7.421893231710516e-06
+  },
+  "three_mesh_gci": {
+    "turbulence": "kOmegaSST",
+    "add_layers": true,
+    "n_layers": 3,
+    "wall_level": [
+      2,
+      2
+    ],
+    "grid_cells": {
+      "coarse": 73551,
+      "medium": 161122,
+      "fine": 346139,
+      "r21": 1.2903233710111703,
+      "r32": 1.2987396137470661
+    },
+    "gci": {
+      "dp_rms_TL1_FL1_mmHg": {
+        "coarse": 4.308411344074796,
+        "medium": 4.138627161516659,
+        "fine": 4.278732289090525,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 0.7433998947348541,
+        "gci_fine_raw_pct": 19.61880599280823,
+        "gci_fine_capped_p2_pct": 19.61880599280823,
+        "f_extrapolated_p2": 4.9502812384891755,
+        "rel_err_med_vs_fine_pct": 3.274454163236414,
+        "passed": false
+      },
+      "dp_mean_TL1_FL1_mmHg": {
+        "coarse": 2.2942950557628854,
+        "medium": 2.1087254248289393,
+        "fine": 2.1490552901820643,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 5.865525240801287,
+        "gci_fine_raw_pct": 0.6780337383279329,
+        "gci_fine_capped_p2_pct": 3.527852292444645,
+        "f_extrapolated_p2": 2.209707687238537,
+        "rel_err_med_vs_fine_pct": 1.876632282909218,
+        "passed": true
+      },
+      "dp_mean_TL2_FL2_mmHg": {
+        "coarse": 2.2716415946797457,
+        "medium": 2.099971281638202,
+        "fine": 2.117514528207299,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 8.746522811120963,
+        "gci_fine_raw_pct": 0.12485378499864036,
+        "gci_fine_capped_p2_pct": 1.557452388283241,
+        "f_extrapolated_p2": 2.1438979526807467,
+        "rel_err_med_vs_fine_pct": 0.828482937680207,
+        "passed": true
+      },
+      "dp_mean_TL3_FL3_mmHg": {
+        "coarse": 1.3331564094706145,
+        "medium": 1.1081119805042765,
+        "fine": 1.1242935000224414,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 10.088001313851844,
+        "gci_fine_raw_pct": 0.1488857998349799,
+        "gci_fine_capped_p2_pct": 2.7056449903688167,
+        "f_extrapolated_p2": 1.1486290126307612,
+        "rel_err_med_vs_fine_pct": 1.4392611464748255,
+        "passed": true
+      },
+      "dp_rms_TL2_FL2_mmHg": {
+        "coarse": 4.407048546784532,
+        "medium": 4.184299902440709,
+        "fine": 4.217824155387899,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 7.268908876960647,
+        "gci_fine_raw_pct": 0.1847530306532656,
+        "gci_fine_capped_p2_pct": 1.4941763205103924,
+        "f_extrapolated_p2": 4.268241539204358,
+        "rel_err_med_vs_fine_pct": 0.794823390263103,
+        "passed": true
+      },
+      "dp_max_TL1_FL1_mmHg": {
+        "coarse": 14.361914873879243,
+        "medium": 13.508118157637298,
+        "fine": 14.304985191982183,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 0.26719764585636246,
+        "gci_fine_raw_pct": 98.7972891237705,
+        "gci_fine_capped_p2_pct": 98.7972891237705,
+        "f_extrapolated_p2": 25.611335255370335,
+        "rel_err_med_vs_fine_pct": 5.570554765701693,
+        "passed": false
+      },
+      "dp_max_TL2_FL2_mmHg": {
+        "coarse": 13.93382016737057,
+        "medium": 12.577128093014366,
+        "fine": 13.375150222354279,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 2.0490409754043255,
+        "gci_fine_raw_pct": 10.873766998067095,
+        "gci_fine_capped_p2_pct": 11.216244723834452,
+        "f_extrapolated_p2": 14.575301887250072,
+        "rel_err_med_vs_fine_pct": 5.966453580507491,
+        "passed": false
+      },
+      "dp_max_TL5_FL5_mmHg": {
+        "coarse": -4.5313386572911725,
+        "medium": -4.705023691148355,
+        "fine": -4.324089863150348,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "divergent",
+        "p_raw": null,
+        "gci_fine_raw_pct": null,
+        "gci_fine_capped_p2_pct": null,
+        "f_extrapolated_p2": null,
+        "rel_err_med_vs_fine_pct": 8.809572419951389,
+        "passed": false
+      },
+      "P_sys_inlet_mmHg": {
+        "coarse": 136.16553525361925,
+        "medium": 135.23345609942962,
+        "fine": 135.10356566724045,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "monotonic",
+        "p_raw": 7.507875054333947,
+        "gci_fine_raw_pct": 0.020798488626945007,
+        "gci_fine_capped_p2_pct": 0.1807347077043699,
+        "f_extrapolated_p2": 134.90822243963495,
+        "rel_err_med_vs_fine_pct": 0.09614137979828807,
+        "passed": true
+      },
+      "P_MAP_inlet_mmHg": {
+        "coarse": 85.92842450731898,
+        "medium": 85.82749394235182,
+        "fine": 85.79380713763649,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "monotonic",
+        "p_raw": 4.144138719828261,
+        "gci_fine_raw_pct": 0.026166181827614807,
+        "gci_fine_capped_p2_pct": 0.07381337938390932,
+        "f_extrapolated_p2": 85.74314529095616,
+        "rel_err_med_vs_fine_pct": 0.03926484421106002,
+        "passed": true
+      },
+      "P_sys_outlet_mmHg": {
+        "coarse": 123.5062551544239,
+        "medium": 123.80091163697303,
+        "fine": 123.72276946056043,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 5.10450929356165,
+        "gci_fine_raw_pct": 0.029531853112974057,
+        "gci_fine_capped_p2_pct": 0.11873180782764309,
+        "f_extrapolated_p2": 123.60525083586046,
+        "rel_err_med_vs_fine_pct": 0.06315909088788034,
+        "passed": true
+      },
+      "P_MAP_outlet_mmHg": {
+        "coarse": 82.58337049113919,
+        "medium": 82.62722521550171,
+        "fine": 82.6267371754903,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 17.213618214981732,
+        "gci_fine_raw_pct": 9.292963184755808e-06,
+        "gci_fine_capped_p2_pct": 0.0011103656947140403,
+        "f_extrapolated_p2": 82.6260032083349,
+        "rel_err_med_vs_fine_pct": 0.0005906562791752667,
+        "passed": true
+      },
+      "V_TL_net_ml": {
+        "coarse": 17.361517564496634,
+        "medium": 19.078970252874424,
+        "fine": 19.0685180620266,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 19.52071667204753,
+        "gci_fine_raw_pct": 0.00047631445630135584,
+        "gci_fine_capped_p2_pct": 0.10304373659379289,
+        "f_extrapolated_p2": 19.052798931207263,
+        "rel_err_med_vs_fine_pct": 0.054813860279140314,
+        "passed": true
+      },
+      "qtl_peak_ml_s": {
+        "coarse": 62.85752279070843,
+        "medium": 66.27497006637316,
+        "fine": 67.41907807538455,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "monotonic",
+        "p_raw": 4.1323434171430025,
+        "gci_fine_raw_pct": 1.1361198107658064,
+        "gci_fine_capped_p2_pct": 3.1901817530349907,
+        "f_extrapolated_p2": 69.13971097684481,
+        "rel_err_med_vs_fine_pct": 1.697009276412987,
+        "passed": true
+      },
+      "qfl_peak_ml_s": {
+        "coarse": 149.238319065464,
+        "medium": 149.3956722101888,
+        "fine": 150.47379345876485,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "divergent",
+        "p_raw": null,
+        "gci_fine_raw_pct": null,
+        "gci_fine_capped_p2_pct": null,
+        "f_extrapolated_p2": null,
+        "rel_err_med_vs_fine_pct": 0.7164843949199013,
+        "passed": false
+      },
+      "Q_FL_fraction": {
+        "coarse": 0.6801988982837688,
+        "medium": 0.650900821074689,
+        "fine": 0.6576766265292711,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 5.627897225657158,
+        "gci_fine_raw_pct": 0.40275004395751673,
+        "gci_fine_capped_p2_pct": 1.9367774989682633,
+        "f_extrapolated_p2": 0.6678668128641448,
+        "rel_err_med_vs_fine_pct": 1.0302639901222699,
+        "passed": true
+      },
+      "dp3_area_max_mmHg": {
+        "coarse": 7.635322706542453,
+        "medium": 6.870473869544142,
+        "fine": 7.645282089559188,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "divergent",
+        "p_raw": null,
+        "gci_fine_raw_pct": null,
+        "gci_fine_capped_p2_pct": null,
+        "f_extrapolated_p2": null,
+        "rel_err_med_vs_fine_pct": 10.134462155074257,
+        "passed": false
+      },
+      "dp3_area_mean_mmHg": {
+        "coarse": 1.2760758029807864,
+        "medium": 1.109308438465968,
+        "fine": 1.1172857653068986,
+        "r21": 1.2903233710111703,
+        "r32": 1.2987396137470661,
+        "convergence_type": "oscillatory",
+        "p_raw": 11.643590504430378,
+        "gci_fine_raw_pct": 0.04837234372655977,
+        "gci_fine_capped_p2_pct": 1.3422219310387822,
+        "f_extrapolated_p2": 1.1292829289663575,
+        "rel_err_med_vs_fine_pct": 0.7139916294144708,
+        "passed": true
+      }
+    },
+    "cycle2_to_cycle3_peak_drift": {
+      "coarse_64_lsst": {
+        "dominant_pair": "TL1-FL1",
+        "cycle2_peaks_mmHg": [
+          14.341502695181646,
+          13.927821924075019,
+          8.082207930780228,
+          -2.456012482466562,
+          -4.531264401184345
+        ],
+        "cycle3_peaks_mmHg": [
+          14.361914873879243,
+          13.93382016737057,
+          8.069402877692653,
+          -2.456309506893845,
+          -4.5313386572911725
+        ],
+        "dominant_peak_drift_pct": 0.14212713887284048,
+        "per_pair_peak_drift_pct": [
+          0.14212713887284048,
+          0.043048088919628164,
+          0.15868650111613775,
+          0.012092304591479702,
+          0.0016387233981815176
+        ]
+      },
+      "med_46_lsst": {
+        "dominant_pair": "TL1-FL1",
+        "cycle2_peaks_mmHg": [
+          13.556970425247783,
+          12.591335761453024,
+          6.767949096133677,
+          -2.6492021203823697,
+          -4.694322561087432
+        ],
+        "cycle3_peaks_mmHg": [
+          13.508118157637298,
+          12.577128093014366,
+          6.746654094832763,
+          -2.6452005412925104,
+          -4.705023691148355
+        ],
+        "dominant_peak_drift_pct": 0.361651171838948,
+        "per_pair_peak_drift_pct": [
+          0.361651171838948,
+          0.11296432964334152,
+          0.31563795922519877,
+          0.151276964728884,
+          0.2274405138714863
+        ]
+      },
+      "fine_33_lsst": {
+        "dominant_pair": "TL1-FL1",
+        "cycle2_peaks_mmHg": [
+          14.414537701580585,
+          13.464653583110675,
+          7.8959901162271535,
+          -1.9494373217253411,
+          -4.316556993647154
+        ],
+        "cycle3_peaks_mmHg": [
+          14.304985191982183,
+          13.375150222354279,
+          7.833903760245249,
+          -1.9263024191109395,
+          -4.324089863150348
+        ],
+        "dominant_peak_drift_pct": 0.765834484469126,
+        "per_pair_peak_drift_pct": [
+          0.765834484469126,
+          0.6691764897474303,
+          0.7925340657996618,
+          1.2010005482461719,
+          0.17420705261907016
+        ]
+      }
+    },
+    "raw_cases": {
+      "coarse": {
+        "stage_name": "p03_vv_coarse_64_lsst",
+        "model_key": "OR",
+        "base_cell_m": 0.0064,
+        "turbulence": "kOmegaSST",
+        "rcr_mode": "rcr",
+        "r_dao_scale": 1.0,
+        "d_fen_mm": 0.0,
+        "add_layers": true,
+        "n_layers": 3,
+        "wall_level": [
+          2,
+          2
+        ],
+        "elapsed_s": 790.7865858078003,
+        "checkMesh": {
+          "n_cells": 73551,
+          "n_points": 87898,
+          "n_faces": 232247,
+          "max_non_ortho_deg": 64.726266,
+          "avg_non_ortho_deg": 11.783473,
+          "max_skewness": 3.6711873,
+          "mesh_ok": true
+        },
+        "layer_stats": {
+          "wall_faces": 12512,
+          "avg_layers": 2.79,
+          "overall_thickness_m": 0.00138,
+          "thickness_pct": 76.0
+        },
+        "mesh_volume_ml": 185.21147,
+        "cycle_drift_dp_rms_pct": 0.2879910901112818,
+        "cycle_drift_p_inlet_rms_pct": 0.005071495419735445,
+        "dominant_pair": "TL1-FL1",
+        "dominant_peak_dp_mmHg": 14.361914873879243,
+        "pairs": {
+          "TL1-FL1": {
+            "dp_absmax_signed_mmHg": 14.361914873879243,
+            "dp_max_mmHg": 14.361914873879243,
+            "dp_min_mmHg": 0.005887684203145227,
+            "dp_mean_mmHg": 2.2942950557628854,
+            "dp_rms_mmHg": 4.308411344074796
+          },
+          "TL2-FL2": {
+            "dp_absmax_signed_mmHg": 13.93382016737057,
+            "dp_max_mmHg": 13.93382016737057,
+            "dp_min_mmHg": 0.02080243579231933,
+            "dp_mean_mmHg": 2.2716415946797457,
+            "dp_rms_mmHg": 4.407048546784532
+          },
+          "TL3-FL3": {
+            "dp_absmax_signed_mmHg": 8.069402877692653,
+            "dp_max_mmHg": 8.069402877692653,
+            "dp_min_mmHg": 0.04063294165312925,
+            "dp_mean_mmHg": 1.3331564094706145,
+            "dp_rms_mmHg": 2.5075913920133366
+          },
+          "TL4-FL4": {
+            "dp_absmax_signed_mmHg": -2.456309506893845,
+            "dp_max_mmHg": 0.21819744455784473,
+            "dp_min_mmHg": -2.456309506893845,
+            "dp_mean_mmHg": -0.2803218176037802,
+            "dp_rms_mmHg": 0.7191338308933731
+          },
+          "TL5-FL5": {
+            "dp_absmax_signed_mmHg": -4.5313386572911725,
+            "dp_max_mmHg": 0.29624061282800085,
+            "dp_min_mmHg": -4.5313386572911725,
+            "dp_mean_mmHg": -0.7071652303310422,
+            "dp_rms_mmHg": 1.5308966219484297
+          }
+        },
+        "probes": {
+          "inlet": {
+            "P_sys_mmHg": 136.16553525361925,
+            "P_dias_mmHg": 53.71017637490507,
+            "P_MAP_mmHg": 85.92842450731898,
+            "P_pulse_mmHg": 82.45535887871418
+          },
+          "outlet": {
+            "P_sys_mmHg": 123.5062551544239,
+            "P_dias_mmHg": 52.89501758624629,
+            "P_MAP_mmHg": 82.58337049113919,
+            "P_pulse_mmHg": 70.61123756817761
+          },
+          "T1": {
+            "P_sys_mmHg": 132.6660099526585,
+            "P_dias_mmHg": 53.45999022459607,
+            "P_MAP_mmHg": 85.01661706196218,
+            "P_pulse_mmHg": 79.20601972806243
+          },
+          "T2": {
+            "P_sys_mmHg": 134.12256824001204,
+            "P_dias_mmHg": 53.44569757416849,
+            "P_MAP_mmHg": 85.16877613946221,
+            "P_pulse_mmHg": 80.67687066584355
+          },
+          "T3": {
+            "P_sys_mmHg": 128.6595547117795,
+            "P_dias_mmHg": 53.38304439657117,
+            "P_MAP_mmHg": 84.29415178160501,
+            "P_pulse_mmHg": 75.27651031520833
+          },
+          "T4": {
+            "P_sys_mmHg": 122.31715911316546,
+            "P_dias_mmHg": 53.171827026054615,
+            "P_MAP_mmHg": 82.74405011861924,
+            "P_pulse_mmHg": 69.14533208711084
+          },
+          "T5": {
+            "P_sys_mmHg": 121.27938876693219,
+            "P_dias_mmHg": 53.07290881602103,
+            "P_MAP_mmHg": 82.27145768761773,
+            "P_pulse_mmHg": 68.20647995091116
+          },
+          "F1": {
+            "P_sys_mmHg": 122.37661350269445,
+            "P_dias_mmHg": 53.350679459878776,
+            "P_MAP_mmHg": 82.72232200619929,
+            "P_pulse_mmHg": 69.02593404281568
+          },
+          "F2": {
+            "P_sys_mmHg": 122.96628949764828,
+            "P_dias_mmHg": 53.31022143261062,
+            "P_MAP_mmHg": 82.89713454478246,
+            "P_pulse_mmHg": 69.65606806503766
+          },
+          "F3": {
+            "P_sys_mmHg": 123.45113237112619,
+            "P_dias_mmHg": 53.23547853575478,
+            "P_MAP_mmHg": 82.9609953721344,
+            "P_pulse_mmHg": 70.21565383537141
+          },
+          "F4": {
+            "P_sys_mmHg": 123.92985324113054,
+            "P_dias_mmHg": 53.15112194826902,
+            "P_MAP_mmHg": 83.02437193622303,
+            "P_pulse_mmHg": 70.77873129286152
+          },
+          "F5": {
+            "P_sys_mmHg": 123.98997593562093,
+            "P_dias_mmHg": 53.10805258124428,
+            "P_MAP_mmHg": 82.97862291794877,
+            "P_pulse_mmHg": 70.88192335437665
+          }
+        },
+        "patch_volumes_ml": {
+          "inlet": 74.100000218,
+          "BCT": 11.441103206995,
+          "LCA": 2.3655647629225,
+          "LSA": 4.1156608932425,
+          "outlet": 56.177669333599994
+        },
+        "realized_flow_splits": {
+          "BCT": 0.1544008525416412,
+          "LCA": 0.031923950822713605,
+          "LSA": 0.05554198220154315,
+          "outlet": 0.758133187156909
+        },
+        "target_flow_splits": {
+          "BCT": 0.15,
+          "LCA": 0.031,
+          "LSA": 0.054,
+          "outlet": 0.765
+        },
+        "mass_balance_error_pct": 2.7277193001614083e-06,
+        "patch_pressures": {
+          "inlet": {
+            "P_sys_mmHg": 136.3417854234332,
+            "P_dias_mmHg": 53.73934343110377,
+            "P_MAP_mmHg": 85.97324358439613
+          },
+          "BCT": {
+            "P_sys_mmHg": 136.59320587525116,
+            "P_dias_mmHg": 53.5145521267669,
+            "P_MAP_mmHg": 85.82511985972602
+          },
+          "LCA": {
+            "P_sys_mmHg": 136.82996569637888,
+            "P_dias_mmHg": 53.48067418064461,
+            "P_MAP_mmHg": 85.86367146375991
+          },
+          "LSA": {
+            "P_sys_mmHg": 136.44793040279632,
+            "P_dias_mmHg": 53.46294116228118,
+            "P_MAP_mmHg": 85.75928899537698
+          },
+          "outlet": {
+            "P_sys_mmHg": 124.1252961393545,
+            "P_dias_mmHg": 52.83869985717625,
+            "P_MAP_mmHg": 82.62204600015053
+          }
+        },
+        "z1678_flux": {
+          "n_slices": 41,
+          "t_range_s": [
+            2.0,
+            3.0
+          ],
+          "V_TL_net_ml": 17.361517564496634,
+          "V_FL_net_ml": 36.92696822033975,
+          "qtl_peak_ml_s": 62.85752279070843,
+          "qfl_peak_ml_s": 149.238319065464,
+          "Q_FL_fraction": 0.6801988982837688,
+          "Q_FL_regurgitant_ratio": 0.0,
+          "Q_desc_total_mean_ml_s": 54.28848578483638,
+          "dp3_area_max_mmHg": 7.635322706542453,
+          "dp3_area_mean_mmHg": 1.2760758029807864
+        }
+      },
+      "medium": {
+        "stage_name": "p03_vv_med_46_lsst",
+        "model_key": "OR",
+        "base_cell_m": 0.0046,
+        "turbulence": "kOmegaSST",
+        "rcr_mode": "rcr",
+        "r_dao_scale": 1.0,
+        "d_fen_mm": 0.0,
+        "add_layers": true,
+        "n_layers": 3,
+        "wall_level": [
+          2,
+          2
+        ],
+        "elapsed_s": 2029.8398730754852,
+        "checkMesh": {
+          "n_cells": 161122,
+          "n_points": 192361,
+          "n_faces": 509271,
+          "max_non_ortho_deg": 64.71857,
+          "avg_non_ortho_deg": 11.097266,
+          "max_skewness": 3.7330763,
+          "mesh_ok": true
+        },
+        "layer_stats": {
+          "wall_faces": 24751,
+          "avg_layers": 2.88,
+          "overall_thickness_m": 0.0011,
+          "thickness_pct": 84.1
+        },
+        "mesh_volume_ml": 185.95556,
+        "cycle_drift_dp_rms_pct": 1.0455443487925293,
+        "cycle_drift_p_inlet_rms_pct": 0.010060814545433786,
+        "dominant_pair": "TL1-FL1",
+        "dominant_peak_dp_mmHg": 13.508118157637298,
+        "pairs": {
+          "TL1-FL1": {
+            "dp_absmax_signed_mmHg": 13.508118157637298,
+            "dp_max_mmHg": 13.508118157637298,
+            "dp_min_mmHg": 0.007249046161561523,
+            "dp_mean_mmHg": 2.1087254248289393,
+            "dp_rms_mmHg": 4.138627161516659
+          },
+          "TL2-FL2": {
+            "dp_absmax_signed_mmHg": 12.577128093014366,
+            "dp_max_mmHg": 12.577128093014366,
+            "dp_min_mmHg": -0.09619466104892638,
+            "dp_mean_mmHg": 2.099971281638202,
+            "dp_rms_mmHg": 4.184299902440709
+          },
+          "TL3-FL3": {
+            "dp_absmax_signed_mmHg": 6.746654094832763,
+            "dp_max_mmHg": 6.746654094832763,
+            "dp_min_mmHg": -0.13496459948866857,
+            "dp_mean_mmHg": 1.1081119805042765,
+            "dp_rms_mmHg": 2.1968575694384436
+          },
+          "TL4-FL4": {
+            "dp_absmax_signed_mmHg": -2.6452005412925104,
+            "dp_max_mmHg": 0.16726105554920423,
+            "dp_min_mmHg": -2.6452005412925104,
+            "dp_mean_mmHg": -0.4146025100979298,
+            "dp_rms_mmHg": 0.9023390738329772
+          },
+          "TL5-FL5": {
+            "dp_absmax_signed_mmHg": -4.705023691148355,
+            "dp_max_mmHg": 0.11945332384134133,
+            "dp_min_mmHg": -4.705023691148355,
+            "dp_mean_mmHg": -0.7489321864955173,
+            "dp_rms_mmHg": 1.564818119265937
+          }
+        },
+        "probes": {
+          "inlet": {
+            "P_sys_mmHg": 135.23345609942962,
+            "P_dias_mmHg": 53.715910596487454,
+            "P_MAP_mmHg": 85.82749394235182,
+            "P_pulse_mmHg": 81.51754550294217
+          },
+          "outlet": {
+            "P_sys_mmHg": 123.80091163697303,
+            "P_dias_mmHg": 52.909006611703745,
+            "P_MAP_mmHg": 82.62722521550171,
+            "P_pulse_mmHg": 70.89190502526928
+          },
+          "T1": {
+            "P_sys_mmHg": 132.45954497297856,
+            "P_dias_mmHg": 53.46693564578751,
+            "P_MAP_mmHg": 84.91437216596694,
+            "P_pulse_mmHg": 78.99260932719105
+          },
+          "T2": {
+            "P_sys_mmHg": 133.63486238108223,
+            "P_dias_mmHg": 53.444157172485866,
+            "P_MAP_mmHg": 85.03342295570387,
+            "P_pulse_mmHg": 80.19070520859637
+          },
+          "T3": {
+            "P_sys_mmHg": 128.00779236084375,
+            "P_dias_mmHg": 53.386117774325754,
+            "P_MAP_mmHg": 84.08694944703502,
+            "P_pulse_mmHg": 74.621674586518
+          },
+          "T4": {
+            "P_sys_mmHg": 121.7422683341478,
+            "P_dias_mmHg": 53.179234485244066,
+            "P_MAP_mmHg": 82.60739041928808,
+            "P_pulse_mmHg": 68.56303384890373
+          },
+          "T5": {
+            "P_sys_mmHg": 121.138425924148,
+            "P_dias_mmHg": 53.08409591104772,
+            "P_MAP_mmHg": 82.22950017790713,
+            "P_pulse_mmHg": 68.05433001310027
+          },
+          "F1": {
+            "P_sys_mmHg": 122.03684230991156,
+            "P_dias_mmHg": 53.36492508143869,
+            "P_MAP_mmHg": 82.80564674113799,
+            "P_pulse_mmHg": 68.67191722847286
+          },
+          "F2": {
+            "P_sys_mmHg": 122.88887338094685,
+            "P_dias_mmHg": 53.32721287998724,
+            "P_MAP_mmHg": 82.93345167406568,
+            "P_pulse_mmHg": 69.5616605009596
+          },
+          "F3": {
+            "P_sys_mmHg": 123.54009118709924,
+            "P_dias_mmHg": 53.23116013060914,
+            "P_MAP_mmHg": 82.97883746653076,
+            "P_pulse_mmHg": 70.3089310564901
+          },
+          "F4": {
+            "P_sys_mmHg": 123.96392029280487,
+            "P_dias_mmHg": 53.166889820018795,
+            "P_MAP_mmHg": 83.02199292938602,
+            "P_pulse_mmHg": 70.79703047278608
+          },
+          "F5": {
+            "P_sys_mmHg": 124.04004930365473,
+            "P_dias_mmHg": 53.11307394420117,
+            "P_MAP_mmHg": 82.97843236440264,
+            "P_pulse_mmHg": 70.92697535945356
+          }
+        },
+        "patch_volumes_ml": {
+          "inlet": 74.100000218,
+          "BCT": 11.426549136124999,
+          "LCA": 2.362755309785,
+          "LSA": 4.110713725735,
+          "outlet": 56.199981355599995
+        },
+        "realized_flow_splits": {
+          "BCT": 0.1542044413293985,
+          "LCA": 0.031886036475490466,
+          "LSA": 0.05547521880757627,
+          "outlet": 0.7584342940656048
+        },
+        "target_flow_splits": {
+          "BCT": 0.15,
+          "LCA": 0.031,
+          "LSA": 0.054,
+          "outlet": 0.765
+        },
+        "mass_balance_error_pct": 9.321930011077566e-07,
+        "patch_pressures": {
+          "inlet": {
+            "P_sys_mmHg": 135.4345894906397,
+            "P_dias_mmHg": 53.74667589162532,
+            "P_MAP_mmHg": 85.87678744428692
+          },
+          "BCT": {
+            "P_sys_mmHg": 135.96509821967757,
+            "P_dias_mmHg": 53.52351978926747,
+            "P_MAP_mmHg": 85.73381648741793
+          },
+          "LCA": {
+            "P_sys_mmHg": 136.30049407763292,
+            "P_dias_mmHg": 53.49257421680359,
+            "P_MAP_mmHg": 85.77928841057263
+          },
+          "LSA": {
+            "P_sys_mmHg": 135.97739668110304,
+            "P_dias_mmHg": 53.46868718233387,
+            "P_MAP_mmHg": 85.67353315324777
+          },
+          "outlet": {
+            "P_sys_mmHg": 124.28746735131496,
+            "P_dias_mmHg": 52.84543455603789,
+            "P_MAP_mmHg": 82.66475700039696
+          }
+        },
+        "z1678_flux": {
+          "n_slices": 41,
+          "t_range_s": [
+            2.0,
+            3.0
+          ],
+          "V_TL_net_ml": 19.078970252874424,
+          "V_FL_net_ml": 35.573035264893726,
+          "qtl_peak_ml_s": 66.27497006637316,
+          "qfl_peak_ml_s": 149.3956722101888,
+          "Q_FL_fraction": 0.650900821074689,
+          "Q_FL_regurgitant_ratio": 0.0,
+          "Q_desc_total_mean_ml_s": 54.65200551776815,
+          "dp3_area_max_mmHg": 6.870473869544142,
+          "dp3_area_mean_mmHg": 1.109308438465968
+        }
+      },
+      "fine": {
+        "stage_name": "p03_vv_fine_33_lsst",
+        "model_key": "OR",
+        "base_cell_m": 0.0033,
+        "turbulence": "kOmegaSST",
+        "rcr_mode": "rcr",
+        "r_dao_scale": 1.0,
+        "d_fen_mm": 0.0,
+        "add_layers": true,
+        "n_layers": 3,
+        "wall_level": [
+          2,
+          2
+        ],
+        "elapsed_s": 4069.617080450058,
+        "checkMesh": {
+          "n_cells": 346139,
+          "n_points": 412779,
+          "n_faces": 1094725,
+          "max_non_ortho_deg": 64.595069,
+          "avg_non_ortho_deg": 10.496932,
+          "max_skewness": 3.6456073,
+          "mesh_ok": true
+        },
+        "layer_stats": {
+          "wall_faces": 48817,
+          "avg_layers": 2.93,
+          "overall_thickness_m": 0.000858,
+          "thickness_pct": 91.5
+        },
+        "mesh_volume_ml": 186.30831999999998,
+        "cycle_drift_dp_rms_pct": 1.5172618573774905,
+        "cycle_drift_p_inlet_rms_pct": 0.017660939073872322,
+        "dominant_pair": "TL1-FL1",
+        "dominant_peak_dp_mmHg": 14.304985191982183,
+        "pairs": {
+          "TL1-FL1": {
+            "dp_absmax_signed_mmHg": 14.304985191982183,
+            "dp_max_mmHg": 14.304985191982183,
+            "dp_min_mmHg": 0.05449985706825089,
+            "dp_mean_mmHg": 2.1490552901820643,
+            "dp_rms_mmHg": 4.278732289090525
+          },
+          "TL2-FL2": {
+            "dp_absmax_signed_mmHg": 13.375150222354279,
+            "dp_max_mmHg": 13.375150222354279,
+            "dp_min_mmHg": -0.17406456506984114,
+            "dp_mean_mmHg": 2.117514528207299,
+            "dp_rms_mmHg": 4.217824155387899
+          },
+          "TL3-FL3": {
+            "dp_absmax_signed_mmHg": 7.833903760245249,
+            "dp_max_mmHg": 7.833903760245249,
+            "dp_min_mmHg": -0.42821846668668684,
+            "dp_mean_mmHg": 1.1242935000224414,
+            "dp_rms_mmHg": 2.3091573649916612
+          },
+          "TL4-FL4": {
+            "dp_absmax_signed_mmHg": -1.9263024191109395,
+            "dp_max_mmHg": 0.20743030906861293,
+            "dp_min_mmHg": -1.9263024191109395,
+            "dp_mean_mmHg": -0.3040409796426654,
+            "dp_rms_mmHg": 0.644904126711647
+          },
+          "TL5-FL5": {
+            "dp_absmax_signed_mmHg": -4.324089863150348,
+            "dp_max_mmHg": 0.15175473030903674,
+            "dp_min_mmHg": -4.324089863150348,
+            "dp_mean_mmHg": -0.6750093266420231,
+            "dp_rms_mmHg": 1.4000988187323908
+          }
+        },
+        "probes": {
+          "inlet": {
+            "P_sys_mmHg": 135.10356566724045,
+            "P_dias_mmHg": 53.71646999249218,
+            "P_MAP_mmHg": 85.79380713763649,
+            "P_pulse_mmHg": 81.38709567474827
+          },
+          "outlet": {
+            "P_sys_mmHg": 123.72276946056043,
+            "P_dias_mmHg": 52.90112308836279,
+            "P_MAP_mmHg": 82.6267371754903,
+            "P_pulse_mmHg": 70.82164637219765
+          },
+          "T1": {
+            "P_sys_mmHg": 132.6778331750003,
+            "P_dias_mmHg": 53.46563616391812,
+            "P_MAP_mmHg": 84.89926119261548,
+            "P_pulse_mmHg": 79.21219701108218
+          },
+          "T2": {
+            "P_sys_mmHg": 133.0781891002716,
+            "P_dias_mmHg": 53.44719177205133,
+            "P_MAP_mmHg": 84.96404779354054,
+            "P_pulse_mmHg": 79.63099732822027
+          },
+          "T3": {
+            "P_sys_mmHg": 127.76298647800795,
+            "P_dias_mmHg": 53.385201123940426,
+            "P_MAP_mmHg": 84.10140723479348,
+            "P_pulse_mmHg": 74.37778535406753
+          },
+          "T4": {
+            "P_sys_mmHg": 122.49964762102034,
+            "P_dias_mmHg": 53.179376396914876,
+            "P_MAP_mmHg": 82.72382780659882,
+            "P_pulse_mmHg": 69.32027122410547
+          },
+          "T5": {
+            "P_sys_mmHg": 121.59126441558554,
+            "P_dias_mmHg": 53.07761335292214,
+            "P_MAP_mmHg": 82.31730140099222,
+            "P_pulse_mmHg": 68.5136510626634
+          },
+          "F1": {
+            "P_sys_mmHg": 121.42663037608213,
+            "P_dias_mmHg": 53.35052352205445,
+            "P_MAP_mmHg": 82.75020590243341,
+            "P_pulse_mmHg": 68.07610685402767
+          },
+          "F2": {
+            "P_sys_mmHg": 122.7735453963734,
+            "P_dias_mmHg": 53.29101055270785,
+            "P_MAP_mmHg": 82.84653326533325,
+            "P_pulse_mmHg": 69.48253484366555
+          },
+          "F3": {
+            "P_sys_mmHg": 123.48755911686176,
+            "P_dias_mmHg": 53.25705323505805,
+            "P_MAP_mmHg": 82.97711373477105,
+            "P_pulse_mmHg": 70.23050588180371
+          },
+          "F4": {
+            "P_sys_mmHg": 123.94663512127237,
+            "P_dias_mmHg": 53.16259534184091,
+            "P_MAP_mmHg": 83.02786878624147,
+            "P_pulse_mmHg": 70.78403977943145
+          },
+          "F5": {
+            "P_sys_mmHg": 124.05208704363847,
+            "P_dias_mmHg": 53.11494519809309,
+            "P_MAP_mmHg": 82.99231072763425,
+            "P_pulse_mmHg": 70.93714184554537
+          }
+        },
+        "patch_volumes_ml": {
+          "inlet": 74.100000218,
+          "BCT": 11.420720445055,
+          "LCA": 2.361596168535,
+          "LSA": 4.1087493555175,
+          "outlet": 56.208933763699996
+        },
+        "realized_flow_splits": {
+          "BCT": 0.15412578153111442,
+          "LCA": 0.03187039354368764,
+          "LSA": 0.05544870908811986,
+          "outlet": 0.758555109289271
+        },
+        "target_flow_splits": {
+          "BCT": 0.15,
+          "LCA": 0.031,
+          "LSA": 0.054,
+          "outlet": 0.765
+        },
+        "mass_balance_error_pct": 6.547807015651547e-07,
+        "patch_pressures": {
+          "inlet": {
+            "P_sys_mmHg": 135.2839791294436,
+            "P_dias_mmHg": 53.743903086089794,
+            "P_MAP_mmHg": 85.83885394396086
+          },
+          "BCT": {
+            "P_sys_mmHg": 135.76611825556535,
+            "P_dias_mmHg": 53.51894833581113,
+            "P_MAP_mmHg": 85.70103532482636
+          },
+          "LCA": {
+            "P_sys_mmHg": 136.12838904871535,
+            "P_dias_mmHg": 53.49066434973612,
+            "P_MAP_mmHg": 85.74804704860179
+          },
+          "LSA": {
+            "P_sys_mmHg": 135.79927525739717,
+            "P_dias_mmHg": 53.46823190989227,
+            "P_MAP_mmHg": 85.643017157106
+          },
+          "outlet": {
+            "P_sys_mmHg": 124.2805508074984,
+            "P_dias_mmHg": 52.850577864023535,
+            "P_MAP_mmHg": 82.67612509385896
+          }
+        },
+        "z1678_flux": {
+          "n_slices": 41,
+          "t_range_s": [
+            2.0,
+            3.0
+          ],
+          "V_TL_net_ml": 19.0685180620266,
+          "V_FL_net_ml": 36.63471326774147,
+          "qtl_peak_ml_s": 67.41907807538455,
+          "qfl_peak_ml_s": 150.47379345876485,
+          "Q_FL_fraction": 0.6576766265292711,
+          "Q_FL_regurgitant_ratio": 0.0,
+          "Q_desc_total_mean_ml_s": 55.70323132976807,
+          "dp3_area_max_mmHg": 7.645282089559188,
+          "dp3_area_mean_mmHg": 1.1172857653068986
+        }
+      }
+    }
+  },
+  "three_phantom_catheter_validation": {
+    "variant": "layered_sst",
+    "models": {
+      "OR": {
+        "catheter_inlet_Psys_Pdias_mmHg": [
+          126.41874,
+          59.956059999999994
+        ],
+        "rcr_inlet_Psys_Pdias_mmHg": [
+          135.23345609942962,
+          53.715910596487454
+        ],
+        "catheter_dominant_pair": "TL1-FL1",
+        "catheter_dominant_dp_mmHg": 7.8717799999999984,
+        "rcr_dominant_pair": "TL1-FL1",
+        "rcr_dominant_dp_mmHg": 13.508118157637298,
+        "rcr_all_pairs_dp_mmHg": [
+          13.508118157637298,
+          12.577128093014366,
+          6.746654094832763,
+          -2.6452005412925104,
+          -4.705023691148355
+        ],
+        "cath_all_pairs_dp_mmHg": [
+          7.8717799999999984,
+          7.72174,
+          7.153720000000004,
+          4.860240000000005,
+          2.8507739999999955
+        ],
+        "v0_fixed_split_dp_mmHg": null,
+        "published_fsi_dp_mmHg": 11.0,
+        "sign_concordant": true,
+        "flow_splits": {
+          "BCT": 0.1542044413293985,
+          "LCA": 0.031886036475490466,
+          "LSA": 0.05547521880757627,
+          "outlet": 0.7584342940656048
+        },
+        "target_flow_splits": {
+          "BCT": 0.15,
+          "LCA": 0.031,
+          "LSA": 0.054,
+          "outlet": 0.765
+        },
+        "mass_balance_error_pct": 9.321930011077566e-07,
+        "cycle_drift_dp_rms_pct": 1.0455443487925293,
+        "cycle_drift_p_inlet_rms_pct": 0.010060814545433786,
+        "z1678_flux": {
+          "n_slices": 41,
+          "t_range_s": [
+            2.0,
+            3.0
+          ],
+          "V_TL_net_ml": 19.078970252874424,
+          "V_FL_net_ml": 35.573035264893726,
+          "qtl_peak_ml_s": 66.27497006637316,
+          "qfl_peak_ml_s": 149.3956722101888,
+          "Q_FL_fraction": 0.650900821074689,
+          "Q_FL_regurgitant_ratio": 0.0,
+          "Q_desc_total_mean_ml_s": 54.65200551776815,
+          "dp3_area_max_mmHg": 6.870473869544142,
+          "dp3_area_mean_mmHg": 1.109308438465968
+        }
+      },
+      "EN": {
+        "catheter_inlet_Psys_Pdias_mmHg": [
+          137.74682,
+          69.858746
+        ],
+        "rcr_inlet_Psys_Pdias_mmHg": [
+          152.18897177103844,
+          69.77956669656511
+        ],
+        "catheter_dominant_pair": "TL1-FL1",
+        "catheter_dominant_dp_mmHg": 14.586100000000002,
+        "rcr_dominant_pair": "TL1-FL1",
+        "rcr_dominant_dp_mmHg": 31.602846268077087,
+        "rcr_all_pairs_dp_mmHg": [
+          31.602846268077087,
+          29.660364268357455,
+          17.845186338124435,
+          2.968759150752547,
+          -5.306258886730831
+        ],
+        "cath_all_pairs_dp_mmHg": [
+          14.586100000000002,
+          14.39856,
+          11.42988,
+          9.924120000000002,
+          2.6900159999999973
+        ],
+        "v0_fixed_split_dp_mmHg": null,
+        "published_fsi_dp_mmHg": 28.9,
+        "sign_concordant": true,
+        "flow_splits": {
+          "BCT": 0.12099053633996507,
+          "LCA": 0.029711890905328647,
+          "LSA": 0.060361174458228924,
+          "outlet": 0.7889363543517122
+        },
+        "target_flow_splits": {
+          "BCT": 0.114,
+          "LCA": 0.028,
+          "LSA": 0.057,
+          "outlet": 0.801
+        },
+        "mass_balance_error_pct": 4.394476519025236e-06,
+        "cycle_drift_dp_rms_pct": 0.7898661954881365,
+        "cycle_drift_p_inlet_rms_pct": 0.021677032104400668,
+        "z1678_flux": {
+          "n_slices": 41,
+          "t_range_s": [
+            2.0,
+            3.0
+          ],
+          "V_TL_net_ml": 29.129650932533018,
+          "V_FL_net_ml": 27.21348675114003,
+          "qtl_peak_ml_s": 101.09781202958604,
+          "qfl_peak_ml_s": 106.12114082659893,
+          "Q_FL_fraction": 0.48299558508659124,
+          "Q_FL_regurgitant_ratio": 0.0,
+          "Q_desc_total_mean_ml_s": 56.34313768367305,
+          "dp3_area_max_mmHg": 17.859647265779643,
+          "dp3_area_mean_mmHg": 3.045808946930893
+        }
+      },
+      "EX": {
+        "catheter_inlet_Psys_Pdias_mmHg": [
+          142.06584000000004,
+          73.486518
+        ],
+        "rcr_inlet_Psys_Pdias_mmHg": [
+          160.56589393911756,
+          71.31367888695165
+        ],
+        "catheter_dominant_pair": "TL5-FL5",
+        "catheter_dominant_dp_mmHg": -13.187520000000003,
+        "rcr_dominant_pair": "TL5-FL5",
+        "rcr_dominant_dp_mmHg": -26.0841241583708,
+        "rcr_all_pairs_dp_mmHg": [
+          11.513607379070862,
+          10.949326972650255,
+          -5.158447980761906,
+          -20.854860603736057,
+          -26.0841241583708
+        ],
+        "cath_all_pairs_dp_mmHg": [
+          -7.5716980000000005,
+          -7.421657999999999,
+          -6.157032000000001,
+          -8.493379999999998,
+          -13.187520000000003
+        ],
+        "v0_fixed_split_dp_mmHg": null,
+        "published_fsi_dp_mmHg": -20.6,
+        "sign_concordant": true,
+        "flow_splits": {
+          "BCT": 0.11478380204966437,
+          "LCA": 0.03262305555009479,
+          "LSA": 0.04838868278043342,
+          "outlet": 0.8042044563911392
+        },
+        "target_flow_splits": {
+          "BCT": 0.109,
+          "LCA": 0.031,
+          "LSA": 0.046,
+          "outlet": 0.814
+        },
+        "mass_balance_error_pct": 3.2286682094709087e-07,
+        "cycle_drift_dp_rms_pct": 0.588144764353007,
+        "cycle_drift_p_inlet_rms_pct": 0.02137906470528937,
+        "z1678_flux": {
+          "n_slices": 41,
+          "t_range_s": [
+            2.0,
+            3.0
+          ],
+          "V_TL_net_ml": 28.905321708674695,
+          "V_FL_net_ml": 28.49265146774063,
+          "qtl_peak_ml_s": 104.57519975679486,
+          "qfl_peak_ml_s": 114.73086658741332,
+          "Q_FL_fraction": 0.49640518455533517,
+          "Q_FL_regurgitant_ratio": 0.0,
+          "Q_desc_total_mean_ml_s": 57.39797317641533,
+          "dp3_area_max_mmHg": 0.5290894325623867,
+          "dp3_area_mean_mmHg": -0.5476961466035903
+        }
+      }
+    },
+    "polarity_concordance": "3/3"
+  }
+}
